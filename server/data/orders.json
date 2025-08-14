@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ORD40041169",
+    "date": "2025-08-14T14:30:13.450Z",
+    "items": [
+      {
+        "id": "bk1",
+        "name": "The Alchemist",
+        "category": "Books",
+        "price": 399,
+        "image": "images/books/alchemist.jpg",
+        "rating": 4.6,
+        "qty": 1
+      },
+      {
+        "id": "el2",
+        "name": "Over-ear Headphones",
+        "category": "Electronics",
+        "price": 3999,
+        "image": "images/electronics/headphones.jpg",
+        "rating": 4.4,
+        "qty": 1
+      },
+      {
+        "id": "fa2",
+        "name": "Jeans",
+        "category": "Fashion",
+        "price": 1299,
+        "image": "images/fashion/jeans.jpg",
+        "rating": 4.2,
+        "qty": 1
+      }
+    ],
+    "total": 5697,
+    "customer": {
+      "name": "rashyashetty05",
+      "email": "rashyashetty05@gmail.com",
+      "address": "uibgvgfv",
+      "city": "Mangalore",
+      "zip": "576222"
+    },
+    "status": "Confirmed"
+  }
+]

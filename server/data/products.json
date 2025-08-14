@@ -1,0 +1,282 @@
+[
+  {
+    "id": "bk1",
+    "name": "The Alchemist",
+    "category": "Books",
+    "price": 399,
+    "image": "images/books/alchemist.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": "bk2",
+    "name": "Atomic Habits",
+    "category": "Books",
+    "price": 499,
+    "image": "images/books/atomic_habits.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": "bk3",
+    "name": "Harry Potter",
+    "category": "Books",
+    "price": 699,
+    "image": "images/books/harry_potter.jpg",
+    "rating": 4.9
+  },
+  {
+    "id": "bk4",
+    "name": "A Tales",
+    "category": "Books",
+    "price": 349,
+    "image": "images/books/a_tales.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": "bk5",
+    "name": "The Girl",
+    "category": "Books",
+    "price": 429,
+    "image": "images/books/the_girl.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "el1",
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 2499,
+    "image": "images/electronics/earbuds.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "el2",
+    "name": "Over-ear Headphones",
+    "category": "Electronics",
+    "price": 3999,
+    "image": "images/electronics/headphones.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": "el3",
+    "name": "iPhone 16 (Demo)",
+    "category": "Electronics",
+    "price": 79999,
+    "image": "images/electronics/iphone_16.jpg",
+    "rating": 4.7
+  },
+  {
+    "id": "el4",
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 799,
+    "image": "images/electronics/mouse.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": "el5",
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 5999,
+    "image": "images/electronics/watch.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": "fa1",
+    "name": "T-Shirt",
+    "category": "Fashion",
+    "price": 799,
+    "image": "images/fashion/tshirt.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": "fa2",
+    "name": "Jeans",
+    "category": "Fashion",
+    "price": 1299,
+    "image": "images/fashion/jeans.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "fa3",
+    "name": "Hoodie",
+    "category": "Fashion",
+    "price": 1499,
+    "image": "images/fashion/hoodie.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": "fa4",
+    "name": "Saree",
+    "category": "Fashion",
+    "price": 2499,
+    "image": "images/fashion/saree.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": "fa5",
+    "name": "Gown",
+    "category": "Fashion",
+    "price": 3499,
+    "image": "images/fashion/gown.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": "hd1",
+    "name": "Lamp",
+    "category": "Home Decor",
+    "price": 999,
+    "image": "images/homedecor/lamp.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "hd2",
+    "name": "Wall Art",
+    "category": "Home Decor",
+    "price": 1299,
+    "image": "images/homedecor/wall_art.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": "hd3",
+    "name": "Key Holder",
+    "category": "Home Decor",
+    "price": 599,
+    "image": "images/homedecor/key_holder.jpg",
+    "rating": 4.0
+  },
+  {
+    "id": "hd4",
+    "name": "Plant Pot",
+    "category": "Home Decor",
+    "price": 699,
+    "image": "images/homedecor/plant_pot.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "hd5",
+    "name": "Study Table",
+    "category": "Home Decor",
+    "price": 4999,
+    "image": "images/homedecor/study_table.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": "bt1",
+    "name": "Lipstick",
+    "category": "Beauty",
+    "price": 499,
+    "image": "images/beauty/lipstick.jpg",
+    "rating": 4.4
+  },
+  {
+    "id": "bt2",
+    "name": "Face Cream",
+    "category": "Beauty",
+    "price": 699,
+    "image": "images/beauty/face_cream.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": "bt3",
+    "name": "Cleanser",
+    "category": "Beauty",
+    "price": 399,
+    "image": "images/beauty/cleanser.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": "bt4",
+    "name": "Mascara Kit",
+    "category": "Beauty",
+    "price": 599,
+    "image": "images/beauty/maskara.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "bt5",
+    "name": "Mars Kit",
+    "category": "Beauty",
+    "price": 799,
+    "image": "images/beauty/mars_kit.jpg",
+    "rating": 4.0
+  },
+  {
+    "id": "hc1",
+    "name": "Handwash",
+    "category": "Healthcare",
+    "price": 199,
+    "image": "images/healthcare/handwash.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "hc2",
+    "name": "Colgate Pack",
+    "category": "Healthcare",
+    "price": 249,
+    "image": "images/healthcare/colgate.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": "hc3",
+    "name": "Haircare Oil",
+    "category": "Healthcare",
+    "price": 349,
+    "image": "images/healthcare/haircare.jpg",
+    "rating": 4.0
+  },
+  {
+    "id": "hc4",
+    "name": "Temperature Tester",
+    "category": "Healthcare",
+    "price": 999,
+    "image": "images/healthcare/temperature_tester.jpg",
+    "rating": 4.3
+  },
+  {
+    "id": "hc5",
+    "name": "Vapo Rub",
+    "category": "Healthcare",
+    "price": 179,
+    "image": "images/healthcare/vapo_rub.jpg",
+    "rating": 4.1
+  },
+  {
+    "id": "jw1",
+    "name": "Gold Ring",
+    "category": "Jewelry",
+    "price": 14999,
+    "image": "images/jewelry/ring.jpg",
+    "rating": 4.5
+  },
+  {
+    "id": "jw2",
+    "name": "Diamond Pendant",
+    "category": "Jewelry",
+    "price": 39999,
+    "image": "images/jewelry/diamond.jpg",
+    "rating": 4.8
+  },
+  {
+    "id": "jw3",
+    "name": "Gold Necklace",
+    "category": "Jewelry",
+    "price": 29999,
+    "image": "images/jewelry/neck_piece.jpg",
+    "rating": 4.6
+  },
+  {
+    "id": "jw4",
+    "name": "Bangle",
+    "category": "Jewelry",
+    "price": 9999,
+    "image": "images/jewelry/bangle.jpg",
+    "rating": 4.2
+  },
+  {
+    "id": "jw5",
+    "name": "Gold Bar (Demo)",
+    "category": "Jewelry",
+    "price": 49999,
+    "image": "images/jewelry/gold.jpg",
+    "rating": 4.7
+  }
+]
